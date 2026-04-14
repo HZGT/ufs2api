@@ -1,0 +1,4 @@
+fastapi
+hzgt==2026.3.23
+PyInstaller
+uvicorn
