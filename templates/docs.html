@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" rel="stylesheet" href="/static/css/swagger-ui.css">
+    <title>通用 HTML 部署服务 - Swagger UI</title>
+</head>
+<body>
+    <div id="swagger-ui"></div>
+
+    <!-- 本地下载的 swagger-ui-bundle.js, 避免使用国外 CDN -->
+    <script src="/static/js/swagger-ui-bundle.js"></script>
+    <script>
+        const ui = SwaggerUIBundle({
+            url: '/openapi.json',
+            dom_id: '#swagger-ui',
+            layout: 'BaseLayout',
+            deepLinking: true,
+            showExtensions: true,
+            showCommonExtensions: true,
+            presets: [
+                SwaggerUIBundle.presets.apis
+            ]
+        });
+    </script>
+</body>
+</html>

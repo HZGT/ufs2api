@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ufs2api · 服务导航</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            color: #1e293b;
+            background: #f8fafc;
+        }
+        h1 { color: #1e293b; margin-bottom: 0.25rem; }
+        h2 { color: #334155; }
+        .subtitle { color: #64748b; margin-top: 0; }
+        .info {
+            background: #f0f9ff;
+            padding: 1rem 1.2rem;
+            border-radius: 8px;
+            border-left: 4px solid #0ea5e9;
+            margin: 1.5rem 0;
+            line-height: 1.7;
+        }
+        code {
+            background: #eef2ff;
+            padding: 3px 8px;
+            border-radius: 6px;
+            color: #1e293b;
+            font-size: 0.92em;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        .card {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.2rem 1.4rem;
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #1e293b;
+            transition: all 0.15s ease;
+        }
+        .card:hover {
+            border-color: #2563eb;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+            transform: translateY(-2px);
+        }
+        .card-icon { font-size: 1.8rem; line-height: 1; }
+        .card-title { font-size: 1.05rem; font-weight: 600; margin-bottom: 4px; }
+        .card-title code { background: #eef2ff; }
+        .card-desc { color: #64748b; font-size: 0.9rem; line-height: 1.4; }
+        a { color: #2563eb; text-decoration: none; }
+        hr { border: none; border-top: 1px solid #e2e8f0; margin: 2rem 0; }
+        .tip { color: #64748b; line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <h1>🚀 ufs2api 服务导航</h1>
+    <p class="subtitle">通用 HTML 部署与文件下载服务</p>
+
+    <div class="info">
+        <strong>固定路由入口：</strong> 点击下方卡片快速跳转到各功能模块.
+    </div>
+
+    <h2>📍 固定路由</h2>
+    <div class="cards">
+        <a class="card" href="/files/">
+            <div class="card-icon">💾</div>
+            <div>
+                <div class="card-title"><code>/files</code> · 下载文件</div>
+                <div class="card-desc">浏览 filesrc 目录, 点击文件触发下载(强制下载)</div>
+            </div>
+        </a>
+        <a class="card" href="/htmls/">
+            <div class="card-icon">🌐</div>
+            <div>
+                <div class="card-title"><code>/htmls</code> · HTML 服务</div>
+                <div class="card-desc">浏览查看 htmlsrc 下的页面(等价于根路径内容)</div>
+            </div>
+        </a>
+                <a class="card" href="/routes">
+            <div class="card-icon">📋</div>
+            <div>
+                <div class="card-title"><code>/routes</code> · 路由文档</div>
+                <div class="card-desc">列出所有 HTML 文件与下载文件的路由映射, 可点击跳转</div>
+            </div>
+        </a>
+        <!-- <a class="card" href="/docs">
+            <div class="card-icon">📚</div>
+            <div>
+                <div class="card-title"><code>/docs</code> · API 文档</div>
+                <div class="card-desc">Swagger UI 接口文档(使用本地静态资源, 国内可访问)</div>
+            </div>
+        </a> -->
+    </div>
+
+    <hr>
+    <p class="tip">
+        
+    </p>
+</body>
+</html>

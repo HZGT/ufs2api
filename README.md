@@ -23,7 +23,6 @@ pip install fastapi uvicorn hzgt
 
 1. 将 HTML 文件放入 `HTML_DIR/` 目录
 2. 启动服务：
-
 ```bash
 python main.py
 ```
@@ -34,12 +33,12 @@ python main.py
 
 ### URL 映射规则
 
-| URL 路径 | 映射文件 | 说明 |
-|---------|---------|------|
-| `/about` | `HTML_DIR/about.html` | 自动添加 .html 后缀 |
-| `/docs/guide` | `HTML_DIR/docs/guide.html` | 支持多级目录 |
-| `/project/` | `HTML_DIR/project/index.html` | 优先查找 index.html |
-| `/single/` | `HTML_DIR/single/page.html` | 唯一 HTML 文件自动打开 |
+| URL 路径        | 映射文件                          | 说明              |
+|---------------|-------------------------------|-----------------|
+| `/about`      | `HTML_DIR/about.html`         | 自动添加 .html 后缀   |
+| `/docs/guide` | `HTML_DIR/docs/guide.html`    | 支持多级目录          |
+| `/project/`   | `HTML_DIR/project/index.html` | 优先查找 index.html |
+| `/single/`    | `HTML_DIR/single/page.html`   | 唯一 HTML 文件自动打开  |
 
 ### 目录处理逻辑
 
@@ -68,11 +67,11 @@ HTML_PORT=8000         # 监听端口（默认: 8000）
 
 ### 配置项说明
 
-| 配置项 | 类型 | 默认值 | 说明 |
-|-------|------|--------|------|
-| `HTML_DIR` | Path | `html` | HTML 文件存放目录 |
-| `HTML_HOST` | str | `0.0.0.0` | 服务器监听地址 |
-| `HTML_PORT` | int | `8000` | 服务器监听端口 |
+| 配置项         | 类型   | 默认值       | 说明          |
+|-------------|------|-----------|-------------|
+| `HTML_DIR`  | Path | `html`    | HTML 文件存放目录 |
+| `HTML_HOST` | str  | `0.0.0.0` | 服务器监听地址     |
+| `HTML_PORT` | int  | `8000`    | 服务器监听端口     |
 
 ## 🏗️ 项目结构
 
@@ -172,5 +171,3 @@ HTML_DIR/
 ### 路径安全保护
 
 系统内置路径安全检查，防止目录遍历攻击
-
-### 路径安全保护
